@@ -1,0 +1,5 @@
+# Section 109
+
+Interpretation.
+
+109. In this Chapter references to the contravention of any provision of, or the interpretation of, this Constitution shall be construed as including references to the contravention of any provision of, or the interpretation of, the Supreme Court Order.

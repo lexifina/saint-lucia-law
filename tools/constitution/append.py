@@ -9,6 +9,10 @@
    Tesseract with the eng language data), then tools/constitution/order1978.py writes
    constitution/constitution-order-1978/ (preamble, sections 1-3, signature, Schedule 2 paragraphs 1-12,
    footnotes), applying the proof-reading corrections in tools/constitution/order1978-fixes.json.
+3. Schedule 1 to that Order, the Constitution of Saint Lucia as made (in force 22 February 1979): OCRs pages 4-95 of
+   the same scan at 288 dpi with word boxes (ocrpdf.py --tsv --psm 4), then tools/constitution/schedule1978.py
+   writes constitution/constitution-order-1978/schedule-1/ (preamble, sections 1-124, Schedules 1-3), applying the
+   corrections read on the scan in tools/constitution/schedule1978-fixes.txt.
 Commits are made by hand (see the commit messages for identity, dates and trailers).
 """
 import subprocess
@@ -40,6 +44,9 @@ def main():
     for p in (3, 96, 97, 98, 99):
         run(T / 'ocrpdf.py', pdf, src / 'o', '--pages', str(p))
     run(T / 'order1978.py', src / 'o', ROOT / 'constitution' / 'constitution-order-1978', T / 'order1978-fixes.json')
+    run(T / 'ocrpdf.py', pdf, src / 's1', '--pages', '4-95', '--dpi', '288', '--psm', '4', '--tsv')
+    run(T / 'schedule1978.py', src / 's1', T / 'schedule1978-fixes.txt',
+        ROOT / 'constitution' / 'constitution-order-1978' / 'schedule-1')
 
 
 if __name__ == '__main__':
