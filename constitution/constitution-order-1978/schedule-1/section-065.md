@@ -1,0 +1,5 @@
+# Section 65
+
+Governor-General to be informed concerning matters of government.
+
+65. The Prime Minister shall keep the Governor-General fully informed concerning the general conduct of the government of Saint Lucia and shall furnish the Governor-General with such information as he may request with respect to any particular matter relating to the government of Saint Lucia.

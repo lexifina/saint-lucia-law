@@ -1,0 +1,39 @@
+# Section 35
+
+Speaker.
+
+35.—(1) When the House first meets after any general election of members and before it proceeds to the despatch of any other business, it shall elect a person to be the Speaker; and if the office of Speaker falls vacant at any time before the next dissolution of Parliament, the House shall, as soon as practicable, elect another person to that office.
+
+(2) The Speaker may be elected either from among the members of the House who are not members of the Cabinet or Parliamentary Secretaries or from among persons who are not members of the House:
+
+Provided that a person who is not a member of the House shall not be elected as Speaker if—
+
+(a) he is not a Commonwealth citizen; or
+
+(b) he is a person disqualified to be elected as a member by virtue of subsection (1) or (4) of section 32 of this Constitution or by virtue or any law enacted in pursuance of subsection (2), (3) or
+
+(5) of that section.
+
+(3) No business shall be transacted in the House (other than the election of a Speaker) at any time when the office of Speaker is vacant.
+
+(4) A person shall vacate the office of Speaker—
+
+(a) in the case of a Speaker who was elected from among the members of the House—
+
+(i) if he ceases to be a member of the House:
+
+Provided that the Speaker shall not vacate his office by reason only that he ceased to be a member of the House on a dissolution of Parliament, until the House first meets after the dissolution; or
+
+(ii) if he becomes a member of the Cabinet or a Parliamentary Secretary;
+
+(b) in the case of a Speaker who was elected from among persons who were not members of the House—
+
+(i) when the House first meets after any dissolution of Parliament;
+
+(ii) if he ceases to be a Commonwealth citizen;
+
+(iii) if any circumstances arise that would cause him to be disqualified to be elected as a member by virtue of subsection (1) or (4) of section 32 of this Constitution or by virtue of any law enacted in pursuance of subsection (2), (3) or (5) of that section.
+
+(5) If, by virtue of section 34(3) of this Constitution, the Speaker (being an elected member of the House) is required to cease to perform his functions as a member of the House he shall also cease to perform his functions as Speaker; and if the Speaker resumes the performance of his functions as a member of the House, in accordance with the provisions of that section, he shall also resume the performance of his functions as Speaker.
+
+(6) At any time when, by virtue of section 34(3) of this Constitution, the Speaker is unable to perform the functions of his office, those functions shall, until he vacates his seat in the House or resumes the performance of the functions of his office, be performed by the Deputy Speaker or, if the office of Deputy Speaker is vacant or the Deputy Speaker is required to cease to perform his functions as a member of the House by virtue of that subsection, by such member of the House (not being a member of the Cabinet or a Parliamentary Secretary) as the House may elect for the purpose.

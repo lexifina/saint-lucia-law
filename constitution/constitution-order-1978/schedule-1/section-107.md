@@ -1,0 +1,11 @@
+# Section 107
+
+Appeals to Court of Appeal.
+
+107. Subject to the provisions of section 39(8) of this Constitution, an appeal shall lie from decisions of the High Court to the Court of Appeal as of right in the following cases—
+
+(a) final decisions in any civil or criminal proceedings on questions as to the interpretation of this Constitution;
+
+(b) final decisions given in exercise of the jurisdiction conferred on the High Court by section 16 of this Constitution (which relates to the enforcement of the fundamental rights and freedoms); and
+
+(c) such other cases as may be prescribed by Parliament.
