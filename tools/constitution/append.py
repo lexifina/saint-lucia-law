@@ -13,6 +13,9 @@
    the same scan at 288 dpi with word boxes (ocrpdf.py --tsv --psm 4), then tools/constitution/schedule1978.py
    writes constitution/constitution-order-1978/schedule-1/ (preamble, sections 1-124, Schedules 1-3), applying the
    corrections read on the scan in tools/constitution/schedule1978-fixes.txt.
+4. foreign/united-kingdom/1889-interpretation-act/: the Interpretation Act 1889 (52 & 53 Vict. c. 63) as enacted, named
+   in s. 124(12) and (14). legislation.gov.uk publishes it only as a page scan; the text was transcribed from that scan
+   and proof-read, so it is not regenerated here: tools/constitution/ukscan.py checks it word by word against a fresh OCR.
 Commits are made by hand (see the commit messages for identity, dates and trailers).
 """
 import subprocess
